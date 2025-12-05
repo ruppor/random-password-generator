@@ -4,6 +4,6 @@ go 1.12
 
 require (
 	github.com/sethvargo/go-password v0.1.2
-	github.com/sirupsen/logrus v1.4.1
+	github.com/sirupsen/logrus v1.8.3
 	github.com/urfave/cli v1.20.0
 )
